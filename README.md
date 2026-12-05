@@ -20,7 +20,7 @@ I’m a developer focused on creating software that helps small businesses and f
 
 ## 💼 Featured Project
 
-### [BizKipe](https://bizkipev11.vercel.app/)
+### [BizKipe](https://bizkipe.co.ke/)
 
 > Get paid faster. Run your business from your phone.
 
@@ -36,7 +36,7 @@ BizKipe is a free business tool built for small businesses and freelancers in Ke
 - 🖨️ Print reports and summaries
 - 📱 Mobile-friendly and easy to use
 
-**Live demo:** [bizkipev11.vercel.app](https://bizkipev11.vercel.app/)  
+**Live demo:** [bizkipe.co.ke](https://bizkipe.co.ke/)  
 **Type:** Free business tool for SMEs and freelancers  
 **Ready for:** M-Pesa workflows and local business operations
 
